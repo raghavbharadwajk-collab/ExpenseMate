@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ExpenseMate | Login</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topbar"><a class="brand" href="/">ExpenseMate</a></header>
+  <main class="auth-wrap">
+    <section class="panel auth-panel">
+      <h1>Welcome to ExpenseMate</h1>
+      <p class="muted">Manage your money smarter.</p>
+      <div class="tabs">
+        <button type="button" class="tab active" id="login-tab">Login</button>
+        <button type="button" class="tab" id="register-tab">Create account</button>
+      </div>
+      <form id="login-form">
+        <label>Email address<input id="login-email" type="email" required autocomplete="email"></label>
+        <label>Password<input id="login-password" type="password" required autocomplete="current-password"></label>
+        <button class="primary full" type="submit">Login</button>
+      </form>
+      <form id="register-form" hidden>
+        <label>Full name<input id="register-name" type="text" minlength="2" maxlength="100" required autocomplete="name"></label>
+        <label>Email address<input id="register-email" type="email" required autocomplete="email"></label>
+        <label>Password (at least 8 characters)<input id="register-password" type="password" minlength="8" required autocomplete="new-password"></label>
+        <button class="primary full" type="submit">Create account</button>
+      </form>
+      <p id="auth-message" class="message" role="status"></p>
+    </section>
+  </main>
+  <script src="js/auth.js"></script>
+</body>
+</html>

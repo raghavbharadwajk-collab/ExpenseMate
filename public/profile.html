@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ExpenseMate | My Profile</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topbar"><a class="brand" href="/">ExpenseMate</a><nav><a href="/">Dashboard</a><button id="profile-logout" class="ghost">Logout</button></nav></header>
+  <main class="container profile-container">
+    <section class="panel">
+      <p class="eyebrow">ACCOUNT SETTINGS</p><h1>My profile</h1>
+      <form id="profile-form" class="stack-form">
+        <label>Full name<input id="profile-name" maxlength="100" required></label>
+        <label>Email address<input id="profile-email" type="email" required></label>
+        <button class="primary" type="submit">Save profile</button>
+      </form>
+      <p id="profile-message" class="message" role="status"></p>
+    </section>
+    <section class="panel">
+      <p class="eyebrow">SECURITY</p><h2>Change password</h2>
+      <form id="password-form" class="stack-form">
+        <label>Current password<input id="current-password" type="password" required autocomplete="current-password"></label>
+        <label>New password<input id="new-password" type="password" minlength="8" required autocomplete="new-password"></label>
+        <label>Confirm new password<input id="confirm-password" type="password" minlength="8" required autocomplete="new-password"></label>
+        <button class="primary" type="submit">Change password</button>
+      </form>
+      <p id="password-message" class="message" role="status"></p>
+    </section>
+  </main>
+  <footer>ExpenseMate · Your account, your control.</footer>
+  <script src="js/profile.js"></script>
+</body>
+</html>
