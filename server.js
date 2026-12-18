@@ -22,11 +22,15 @@ const dbConfig = {
     user: process.env.DB_USER || process.env.MYSQLUSER,
     password: process.env.DB_PASSWORD || process.env.MYSQLPASSWORD,
     database: process.env.DB_NAME || process.env.MYSQLDATABASE,
+
     waitForConnections: true,
     connectionLimit: 10,
     queueLimit: 0,
     dateStrings: true,
-     allowPublicKeyRetrieval: true
+
+    ssl: {
+        minVersion: "TLSv1.2"
+    }
 };
 
 if (!dbConfig.user || !dbConfig.database) {
