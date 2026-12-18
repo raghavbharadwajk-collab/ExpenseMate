@@ -1,0 +1,19 @@
+{
+    "name": "ExpenseMate - Smart Expense Tracker",
+    "short_name": "ExpenseMate",
+    "description": "Manage your income, expenses and monthly budgets.",
+    "start_url": "/",
+    "scope": "/",
+    "display": "standalone",
+    "orientation": "portrait",
+    "background_color": "#ffffff",
+    "theme_color": "#2563eb",
+    "icons": [
+        {
+            "src": "/icons/expensemate.svg",
+            "sizes": "any",
+            "type": "image/svg+xml",
+            "purpose": "any"
+        }
+    ]
+}

@@ -1,11 +1,22 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>ExpenseMate | Dashboard</title>
-  <link rel="stylesheet" href="css/style.css">
-  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ExpenseMate | Dashboard</title>
+
+    <meta name="description" content="ExpenseMate helps you manage income, expenses and monthly budgets.">
+
+    <meta name="theme-color" content="#2563eb">
+
+    <link rel="manifest" href="/manifest.json">
+    <link rel="icon" href="/icons/expensemate.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="/icons/expensemate.svg">
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
 </head>
 <body>
   <header class="topbar">
@@ -56,5 +67,17 @@
   </main>
   <footer>ExpenseMate · Manage your money. Manage your future.</footer>
   <script src="js/app.js"></script>
+  <script>
+    if ("serviceWorker" in navigator) {
+        window.addEventListener("load", async () => {
+            try {
+                await navigator.serviceWorker.register("/sw.js");
+                console.log("ExpenseMate PWA registered successfully!");
+            } catch (error) {
+                console.error("Service Worker registration failed:", error);
+            }
+        });
+    }
+</script>
 </body>
 </html>
